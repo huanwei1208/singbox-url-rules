@@ -44,8 +44,8 @@ with cache-busting URLs and new local paths:
 
 ```text
 https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-reject.yaml?cb=2026070201-robinhood
-https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-direct.yaml?cb=2026072101-okx-direct
-https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-proxy.yaml?cb=2026072101-okx-direct
+https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-direct.yaml?cb=2026120401-media-okx
+https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-proxy.yaml?cb=2026120401-media-okx
 ```
 
 ## Rule Order
@@ -55,6 +55,7 @@ Use this order in a Clash/Mihomo profile:
 ```yaml
 rules:
   - RULE-SET,privacy-reject,REJECT
+  - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
   - RULE-SET,foreign-proxy,PROXY
   - DOMAIN-SUFFIX,hk,DIRECT
   - GEOIP,HK,DIRECT,no-resolve

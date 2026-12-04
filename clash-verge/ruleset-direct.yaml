@@ -117,6 +117,7 @@ payload:
   - DOMAIN-SUFFIX,douyin.com
   - DOMAIN-SUFFIX,douyincdn.com
   - DOMAIN-SUFFIX,douyinpic.com
+  - DOMAIN-SUFFIX,douyinvod.com
   - DOMAIN-SUFFIX,iesdouyin.com
   - DOMAIN-SUFFIX,bytedance.com
   - DOMAIN-SUFFIX,byteimg.com
@@ -128,23 +129,34 @@ payload:
   - DOMAIN-SUFFIX,biliapi.net
   - DOMAIN-SUFFIX,biliapi.com
   - DOMAIN-SUFFIX,bilivideo.com
+  - DOMAIN-SUFFIX,bilivideo.cn
   - DOMAIN-SUFFIX,hdslb.com
   - DOMAIN-SUFFIX,acgvideo.com
   - DOMAIN-SUFFIX,iqiyi.com
   - DOMAIN-SUFFIX,qiyi.com
   - DOMAIN-SUFFIX,youku.com
+  - DOMAIN-SUFFIX,ykimg.com
   - DOMAIN-SUFFIX,mgtv.com
   - DOMAIN-SUFFIX,miguvideo.com
+  - DOMAIN-SUFFIX,xiaohongshu.com
+  - DOMAIN-SUFFIX,xhscdn.com
+  - DOMAIN-SUFFIX,weibo.com
+  - DOMAIN-SUFFIX,weibocdn.com
+  - DOMAIN-SUFFIX,sinaimg.cn
   - DOMAIN-SUFFIX,meituan.com
   - DOMAIN-SUFFIX,meituan.net
   - DOMAIN-SUFFIX,dianping.com
   - DOMAIN-SUFFIX,jd.com
   - DOMAIN-SUFFIX,jdcdn.com
+  - DOMAIN-SUFFIX,360buyimg.com
   - DOMAIN-SUFFIX,pinduoduo.com
   - DOMAIN-SUFFIX,yangkeduo.com
+  - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,zhihu.com
+  - DOMAIN-SUFFIX,zhimg.com
   - DOMAIN-SUFFIX,chsi.com.cn
   - DOMAIN-SUFFIX,163.com
+  - DOMAIN-SUFFIX,126.net
   - DOMAIN-SUFFIX,wps.cn
   - DOMAIN-SUFFIX,wpscdn.cn
   - DOMAIN-SUFFIX,ksord.com
@@ -183,10 +195,21 @@ payload:
   - DOMAIN-SUFFIX,hxb.com.cn
   - DOMAIN-SUFFIX,pingan.com
   - DOMAIN-SUFFIX,cgbchina.com.cn
+  - DOMAIN,static.okx.com
+  - DOMAIN,static.okx.com.cdn.cloudflare.net
+  - DOMAIN,d1w1p0smpsoh5j.cloudfront.net
+  - DOMAIN,dfccd2aelcoyz.cloudfront.net
+  - DOMAIN,dkapi.geetest.com
   - DOMAIN-SUFFIX,okx.com
   - DOMAIN-SUFFIX,okx.com.cn
+  - DOMAIN-SUFFIX,okex.com
   - DOMAIN-SUFFIX,oklink.com
   - DOMAIN-SUFFIX,okx-dns.com
+  - DOMAIN-SUFFIX,okg.com
+  - DOMAIN-SUFFIX,okstatic.com
+  - DOMAIN-SUFFIX,coinall.ltd
+  - DOMAIN-SUFFIX,jingyunyilian.com
+  - DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
   - DOMAIN-KEYWORD,okx
   - DOMAIN-KEYWORD,okex
   - DOMAIN-KEYWORD,alipay
