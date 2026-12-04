@@ -1,4 +1,5 @@
 payload:
+  # Local, private, and VPN loop-prevention
   - DOMAIN,localhost
   - DOMAIN-SUFFIX,local
   - IP-CIDR,127.0.0.0/8,no-resolve
@@ -11,90 +12,74 @@ payload:
   - IP-CIDR6,fc00::/7,no-resolve
   - IP-CIDR6,fe80::/10,no-resolve
   - IP-CIDR,38.71.113.198/32,no-resolve
+
+  # Direct DNS
   - DOMAIN,dns.alidns.com
   - DOMAIN,doh.pub
   - DOMAIN,dot.pub
   - DOMAIN,dns.pub
-  - DOMAIN,dns.baidu.com
-  - DOMAIN,doh.360.cn
   - IP-CIDR,223.5.5.5/32,no-resolve
   - IP-CIDR,223.6.6.6/32,no-resolve
   - IP-CIDR,119.29.29.29/32,no-resolve
   - IP-CIDR,182.254.116.116/32,no-resolve
   - IP-CIDR,180.76.76.76/32,no-resolve
+
+  # OKX (strictly DIRECT; hard-blocked on US VPS)
+  - DOMAIN,d1w1p0smpsoh5j.cloudfront.net
+  - DOMAIN,dfccd2aelcoyz.cloudfront.net
+  - DOMAIN,dkapi.geetest.com
+  - DOMAIN-SUFFIX,okx.com
+  - DOMAIN-SUFFIX,okex.com
+  - DOMAIN-SUFFIX,oklink.com
+  - DOMAIN-SUFFIX,okx-dns.com
+  - DOMAIN-SUFFIX,okg.com
+  - DOMAIN-SUFFIX,okstatic.com
+  - DOMAIN-SUFFIX,coinall.ltd
+  - DOMAIN-SUFFIX,jingyunyilian.com
+  - DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
+  - DOMAIN-KEYWORD,okx
+  - DOMAIN-KEYWORD,okex
+
+  # Apple system, App Store, CDN, iCloud
   - DOMAIN-SUFFIX,apple.com
   - DOMAIN-SUFFIX,icloud.com
   - DOMAIN-SUFFIX,me.com
   - DOMAIN-SUFFIX,mac.com
-  - DOMAIN-SUFFIX,apps.apple.com
   - DOMAIN-SUFFIX,appstore.com
-  - DOMAIN-SUFFIX,itunes.apple.com
   - DOMAIN-SUFFIX,mzstatic.com
   - DOMAIN-SUFFIX,itunes-apple.com
   - DOMAIN-SUFFIX,itunes.com
   - DOMAIN-SUFFIX,appsto.re
-  - DOMAIN-SUFFIX,appldnld.apple.com
-  - DOMAIN-SUFFIX,iosapps.itunes.apple.com
-  - DOMAIN-SUFFIX,oscdn.apple.com
-  - DOMAIN-SUFFIX,supportdownload.apple.com
-  - DOMAIN-SUFFIX,swcdn.apple.com
-  - DOMAIN-SUFFIX,swdist.apple.com
-  - DOMAIN-SUFFIX,swscan.apple.com
-  - DOMAIN-SUFFIX,mesu.apple.com
-  - DOMAIN-SUFFIX,gdmf.apple.com
-  - DOMAIN-SUFFIX,updates-http.cdn-apple.com
   - DOMAIN-SUFFIX,cdn-apple.com
   - DOMAIN-SUFFIX,aaplimg.com
   - DOMAIN-SUFFIX,apple-dns.net
   - DOMAIN-SUFFIX,apple-mapkit.com
   - DOMAIN-SUFFIX,icloud-content.com
   - DOMAIN-SUFFIX,apple-cloudkit.com
-  - DOMAIN-KEYWORD,appstore
-  - DOMAIN-KEYWORD,itunes
-  - DOMAIN-KEYWORD,mzstatic
+
+  # Mainland AI & meetings (non-.cn; all .cn domains covered by DOMAIN-SUFFIX,cn)
   - DOMAIN-SUFFIX,deepseek.com
-  - DOMAIN-SUFFIX,deepseek.cn
   - DOMAIN-SUFFIX,kimi.com
-  - DOMAIN-SUFFIX,moonshot.cn
   - DOMAIN-SUFFIX,moonshotai.com
   - DOMAIN-SUFFIX,tongyi.com
   - DOMAIN-SUFFIX,qwen.ai
-  - DOMAIN-SUFFIX,dashscope.aliyuncs.com
-  - DOMAIN-SUFFIX,modelscope.cn
   - DOMAIN-SUFFIX,doubao.com
   - DOMAIN-SUFFIX,volcengine.com
   - DOMAIN-SUFFIX,volces.com
   - DOMAIN-SUFFIX,baidu.com
   - DOMAIN-SUFFIX,tencent.com
   - DOMAIN-SUFFIX,qq.com
-  - DOMAIN-SUFFIX,meeting.tencent.com
-  - DOMAIN-SUFFIX,wemeet.tencent.com
-  - DOMAIN-SUFFIX,wemeet.qq.com
   - DOMAIN-SUFFIX,voovmeeting.com
-  - DOMAIN-KEYWORD,tencentmeeting
   - DOMAIN-KEYWORD,wemeet
   - DOMAIN-KEYWORD,voovmeeting
-  - DOMAIN-SUFFIX,zhipuai.cn
-  - DOMAIN-SUFFIX,chatglm.cn
-  - DOMAIN-SUFFIX,bigmodel.cn
   - DOMAIN-SUFFIX,z.ai
   - DOMAIN-SUFFIX,minimaxi.com
   - DOMAIN-SUFFIX,hailuoai.com
-  - DOMAIN-SUFFIX,sensenova.cn
-  - DOMAIN-SUFFIX,xfyun.cn
   - DOMAIN-SUFFIX,xfyun.com
-  - DOMAIN-SUFFIX,sparkdesk.cn
   - DOMAIN-SUFFIX,baichuan-ai.com
   - DOMAIN-SUFFIX,stepfun.com
-  - DOMAIN-SUFFIX,metaso.cn
-  - DOMAIN-SUFFIX,tiangong.cn
-  - DOMAIN-KEYWORD,deepseek
-  - DOMAIN-KEYWORD,doubao
-  - DOMAIN-KEYWORD,zhipuai
-  - DOMAIN-KEYWORD,chatglm
-  - DOMAIN-KEYWORD,zhipu
-  - DOMAIN-KEYWORD,sparkdesk
-  - DOMAIN-KEYWORD,hailuoai
+
+  # Mainland daily apps, video, and image CDNs
   - DOMAIN-SUFFIX,alipay.com
   - DOMAIN-SUFFIX,alipayobjects.com
   - DOMAIN-SUFFIX,alicdn.com
@@ -108,10 +93,7 @@ payload:
   - DOMAIN-SUFFIX,amap.com
   - DOMAIN-SUFFIX,autonavi.com
   - DOMAIN-SUFFIX,wechat.com
-  - DOMAIN-SUFFIX,weixin.qq.com
-  - DOMAIN-SUFFIX,wechatpay.cn
-  - DOMAIN-SUFFIX,qpic.cn
-  - DOMAIN-SUFFIX,gtimg.cn
+  - DOMAIN-SUFFIX,weixinbridge.com
   - DOMAIN-SUFFIX,myqcloud.com
   - DOMAIN-SUFFIX,qcloud.com
   - DOMAIN-SUFFIX,douyin.com
@@ -122,14 +104,12 @@ payload:
   - DOMAIN-SUFFIX,bytedance.com
   - DOMAIN-SUFFIX,byteimg.com
   - DOMAIN-SUFFIX,bytetos.com
-  - DOMAIN-SUFFIX,bytecdn.cn
   - DOMAIN-SUFFIX,zijieapi.com
   - DOMAIN-SUFFIX,snssdk.com
   - DOMAIN-SUFFIX,bilibili.com
   - DOMAIN-SUFFIX,biliapi.net
   - DOMAIN-SUFFIX,biliapi.com
   - DOMAIN-SUFFIX,bilivideo.com
-  - DOMAIN-SUFFIX,bilivideo.cn
   - DOMAIN-SUFFIX,hdslb.com
   - DOMAIN-SUFFIX,acgvideo.com
   - DOMAIN-SUFFIX,iqiyi.com
@@ -142,7 +122,6 @@ payload:
   - DOMAIN-SUFFIX,xhscdn.com
   - DOMAIN-SUFFIX,weibo.com
   - DOMAIN-SUFFIX,weibocdn.com
-  - DOMAIN-SUFFIX,sinaimg.cn
   - DOMAIN-SUFFIX,meituan.com
   - DOMAIN-SUFFIX,meituan.net
   - DOMAIN-SUFFIX,dianping.com
@@ -154,78 +133,32 @@ payload:
   - DOMAIN-SUFFIX,pddpic.com
   - DOMAIN-SUFFIX,zhihu.com
   - DOMAIN-SUFFIX,zhimg.com
-  - DOMAIN-SUFFIX,chsi.com.cn
   - DOMAIN-SUFFIX,163.com
   - DOMAIN-SUFFIX,126.net
-  - DOMAIN-SUFFIX,wps.cn
-  - DOMAIN-SUFFIX,wpscdn.cn
   - DOMAIN-SUFFIX,ksord.com
   - DOMAIN-SUFFIX,ksosoft.com
-  - DOMAIN-SUFFIX,weixinbridge.com
-  - DOMAIN-SUFFIX,amazonaws.com.cn
-  - DOMAIN,i-resv.meituan.com
   - DOMAIN-SUFFIX,bosszhipin.com
   - DOMAIN-SUFFIX,zhipin.com
   - DOMAIN-SUFFIX,kanzhun.com
   - DOMAIN-SUFFIX,yupoo.com
-  - DOMAIN-SUFFIX,10jqka.com.cn
   - DOMAIN-SUFFIX,10jqka.com
   - DOMAIN-SUFFIX,iwencai.com
-  - DOMAIN-SUFFIX,hexin.cn
-  - DOMAIN-SUFFIX,duolingo.cn
-  - DOMAIN-SUFFIX,icloud.com.cn
+  - DOMAIN-SUFFIX,hxdsmy.com
+
+  # Mainland banks (non-.cn)
   - DOMAIN-SUFFIX,cebbank.com
-  - DOMAIN-SUFFIX,cebbank.com.cn
   - DOMAIN-SUFFIX,95595.com
   - DOMAIN-SUFFIX,ebchina.com
-  - DOMAIN-SUFFIX,icbc.com.cn
   - DOMAIN-SUFFIX,ccb.com
-  - DOMAIN-SUFFIX,ccb.com.cn
   - DOMAIN-SUFFIX,abchina.com
-  - DOMAIN-SUFFIX,abchina.com.cn
-  - DOMAIN-SUFFIX,boc.cn
   - DOMAIN-SUFFIX,bankofchina.com
   - DOMAIN-SUFFIX,bankcomm.com
   - DOMAIN-SUFFIX,cmbchina.com
   - DOMAIN-SUFFIX,citicbank.com
-  - DOMAIN-SUFFIX,cmbc.com.cn
-  - DOMAIN-SUFFIX,spdb.com.cn
-  - DOMAIN-SUFFIX,cib.com.cn
   - DOMAIN-SUFFIX,psbc.com
-  - DOMAIN-SUFFIX,hxb.com.cn
   - DOMAIN-SUFFIX,pingan.com
-  - DOMAIN-SUFFIX,cgbchina.com.cn
-  - DOMAIN,static.okx.com
-  - DOMAIN,static.okx.com.cdn.cloudflare.net
-  - DOMAIN,d1w1p0smpsoh5j.cloudfront.net
-  - DOMAIN,dfccd2aelcoyz.cloudfront.net
-  - DOMAIN,dkapi.geetest.com
-  - DOMAIN-SUFFIX,okx.com
-  - DOMAIN-SUFFIX,okx.com.cn
-  - DOMAIN-SUFFIX,okex.com
-  - DOMAIN-SUFFIX,oklink.com
-  - DOMAIN-SUFFIX,okx-dns.com
-  - DOMAIN-SUFFIX,okg.com
-  - DOMAIN-SUFFIX,okstatic.com
-  - DOMAIN-SUFFIX,coinall.ltd
-  - DOMAIN-SUFFIX,jingyunyilian.com
-  - DOMAIN-SUFFIX,okx.com.cdn.cloudflare.net
-  - DOMAIN-KEYWORD,okx
-  - DOMAIN-KEYWORD,okex
-  - DOMAIN-KEYWORD,alipay
-  - DOMAIN-KEYWORD,wechat
-  - DOMAIN-KEYWORD,weixin
-  - DOMAIN-KEYWORD,meituan
-  - DOMAIN-KEYWORD,zhihu
-  - DOMAIN-KEYWORD,wps
-  - DOMAIN-KEYWORD,bosszhipin
-  - DOMAIN-KEYWORD,zhipin
-  - DOMAIN-KEYWORD,yupoo
-  - DOMAIN-KEYWORD,10jqka
-  - DOMAIN-KEYWORD,douyin
-  - DOMAIN-KEYWORD,bilibili
-  - DOMAIN-KEYWORD,cebbank
-  - DOMAIN-SUFFIX,hk
+
+  # Explicit HK brokerages (broad HK rules removed so overseas HK CDNs use PROXY)
   - DOMAIN-SUFFIX,longbridge.com
   - DOMAIN-SUFFIX,longbridge.sg
   - DOMAIN-SUFFIX,longbridge.hk
@@ -245,17 +178,11 @@ payload:
   - DOMAIN-SUFFIX,tigerfintech.com
   - DOMAIN-SUFFIX,webull.com
   - DOMAIN-SUFFIX,webull.hk
-  - DOMAIN-SUFFIX,webullfintech.com
   - DOMAIN-SUFFIX,webullapp.com
+  - DOMAIN-SUFFIX,webullfintech.com
   - DOMAIN-SUFFIX,usmartsecurities.com
   - DOMAIN-SUFFIX,usmart.hk
   - DOMAIN-SUFFIX,sofi.hk
-  - DOMAIN-KEYWORD,longbridge
-  - DOMAIN-KEYWORD,longport
-  - DOMAIN-KEYWORD,futunn
-  - DOMAIN-KEYWORD,moomoo
-  - DOMAIN-KEYWORD,itiger
-  - DOMAIN-KEYWORD,tigerbrokers
-  - DOMAIN-KEYWORD,webull
-  - DOMAIN-KEYWORD,usmart
+
+  # All .cn TLD
   - DOMAIN-SUFFIX,cn

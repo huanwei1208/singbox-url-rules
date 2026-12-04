@@ -29,6 +29,13 @@ dns:
     - "*.msftconnecttest.com"
     - "*.msftncsi.com"
     - www.msftconnecttest.com
+    - captive.apple.com
+    - connectivitycheck.gstatic.com
+    - "time.*.com"
+    - "ntp.*.com"
+    - "+.pool.ntp.org"
+    - "+.stun.*.*"
+    - "+.stun.*.*.*"
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
@@ -36,8 +43,8 @@ dns:
     - https://1.1.1.1/dns-query
     - https://8.8.8.8/dns-query
   proxy-server-nameserver:
-    - https://1.1.1.1/dns-query
-    - https://8.8.8.8/dns-query
+    - https://223.5.5.5/dns-query
+    - https://doh.pub/dns-query
   nameserver-policy:
     "geosite:cn":
       - https://223.5.5.5/dns-query
@@ -82,23 +89,21 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-direct.yaml?cb=2026120401-media-okx
-    path: ./ruleset-direct-2026120401.yaml
+    url: https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-direct.yaml?cb=2026120402-rules-opt
+    path: ./ruleset-direct-2026120402.yaml
     interval: 86400
   foreign-proxy:
     type: http
     behavior: classical
     format: yaml
-    url: https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-proxy.yaml?cb=2026120401-media-okx
-    path: ./ruleset-proxy-2026120401.yaml
+    url: https://raw.githubusercontent.com/huanwei1208/singbox-url-rules/master/clash-verge/ruleset-proxy.yaml?cb=2026120402-rules-opt
+    path: ./ruleset-proxy-2026120402.yaml
     interval: 86400
 
 rules:
   - RULE-SET,privacy-reject,REJECT
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
   - RULE-SET,foreign-proxy,PROXY
-  - DOMAIN-SUFFIX,hk,DIRECT
-  - GEOIP,HK,DIRECT,no-resolve
   - RULE-SET,cn-direct,DIRECT
   - GEOSITE,cn,DIRECT
   - GEOIP,CN,DIRECT,no-resolve

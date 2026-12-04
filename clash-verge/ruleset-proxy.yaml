@@ -1,4 +1,5 @@
 payload:
+  # Overseas AI & developer tools (O(1) DOMAIN-SUFFIX; avoids slow keyword bloat)
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatgpt.com
@@ -8,47 +9,6 @@ payload:
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,anthropic.com
   - DOMAIN-SUFFIX,claude.ai
-  - DOMAIN-SUFFIX,gemini.google.com
-  - DOMAIN-SUFFIX,bard.google.com
-  - DOMAIN-SUFFIX,notebooklm.google.com
-  - DOMAIN-SUFFIX,labs.google
-  - DOMAIN-SUFFIX,deepmind.google
-  - DOMAIN-SUFFIX,aistudio.google.com
-  - DOMAIN-SUFFIX,ai.google.dev
-  - DOMAIN-SUFFIX,accounts.google.com
-  - DOMAIN-SUFFIX,oauth2.googleapis.com
-  - DOMAIN-SUFFIX,apis.google.com
-  - DOMAIN-SUFFIX,www.googleapis.com
-  - DOMAIN-SUFFIX,clients6.google.com
-  - DOMAIN-SUFFIX,googleapis.com
-  - DOMAIN-SUFFIX,gstatic.com
-  - DOMAIN-SUFFIX,geministatic.com
-  - DOMAIN-SUFFIX,googleusercontent.com
-  - DOMAIN-SUFFIX,generativelanguage.googleapis.com
-  - DOMAIN-SUFFIX,makersuite.google.com
-  - DOMAIN-KEYWORD,google
-  - DOMAIN-SUFFIX,g.co
-  - DOMAIN-SUFFIX,goo.gl
-  - DOMAIN-SUFFIX,google
-  - DOMAIN-SUFFIX,google.com
-  - DOMAIN-SUFFIX,googleblog.com
-  - DOMAIN-SUFFIX,googlesource.com
-  - DOMAIN-SUFFIX,googlecode.com
-  - DOMAIN-SUFFIX,googlevideo.com
-  - DOMAIN-SUFFIX,googletagmanager.com
-  - DOMAIN-SUFFIX,googlesyndication.com
-  - DOMAIN-SUFFIX,googleadservices.com
-  - DOMAIN-SUFFIX,google-analytics.com
-  - DOMAIN-SUFFIX,doubleclick.net
-  - DOMAIN-SUFFIX,2mdn.net
-  - DOMAIN-SUFFIX,gvt1.com
-  - DOMAIN-SUFFIX,gvt2.com
-  - DOMAIN-SUFFIX,gvt3.com
-  - DOMAIN-SUFFIX,ggpht.com
-  - DOMAIN-SUFFIX,ytimg.com
-  - DOMAIN-SUFFIX,youtube.com
-  - DOMAIN-SUFFIX,youtube-nocookie.com
-  - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,perplexity.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,character.ai
@@ -60,13 +20,13 @@ payload:
   - DOMAIN-SUFFIX,microsoft.com
   - DOMAIN-SUFFIX,microsoftonline.com
   - DOMAIN-SUFFIX,live.com
-  - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copilot.cloud.microsoft
   - DOMAIN-SUFFIX,github.com
+  - DOMAIN-SUFFIX,github.io
   - DOMAIN-SUFFIX,githubusercontent.com
+  - DOMAIN-SUFFIX,githubassets.com
+  - DOMAIN-SUFFIX,githubstatus.com
   - DOMAIN-SUFFIX,githubcopilot.com
-  - DOMAIN-SUFFIX,api.githubcopilot.com
-  - DOMAIN-SUFFIX,copilot-proxy.githubusercontent.com
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,anysphere.co
@@ -103,6 +63,93 @@ payload:
   - DOMAIN-SUFFIX,runwayml.com
   - DOMAIN-SUFFIX,leonardo.ai
   - DOMAIN-SUFFIX,deepl.com
+
+  # Google, Gemini, YouTube, auth, API, and media
+  - DOMAIN-KEYWORD,google
+  - DOMAIN-SUFFIX,g.co
+  - DOMAIN-SUFFIX,goo.gl
+  - DOMAIN-SUFFIX,gstatic.com
+  - DOMAIN-SUFFIX,geministatic.com
+  - DOMAIN-SUFFIX,youtube.com
+  - DOMAIN-SUFFIX,youtube-nocookie.com
+  - DOMAIN-SUFFIX,youtu.be
+  - DOMAIN-SUFFIX,ytimg.com
+  - DOMAIN-SUFFIX,gvt1.com
+  - DOMAIN-SUFFIX,gvt2.com
+  - DOMAIN-SUFFIX,gvt3.com
+  - DOMAIN-SUFFIX,ggpht.com
+  - DOMAIN-SUFFIX,doubleclick.net
+  - DOMAIN-SUFFIX,2mdn.net
+
+  # Foreign video, audio, and image CDNs
+  - DOMAIN-SUFFIX,netflix.com
+  - DOMAIN-SUFFIX,nflxvideo.net
+  - DOMAIN-SUFFIX,nflximg.net
+  - DOMAIN-SUFFIX,nflximg.com
+  - DOMAIN-SUFFIX,nflxso.net
+  - DOMAIN-SUFFIX,nflxext.com
+  - DOMAIN-SUFFIX,vimeo.com
+  - DOMAIN-SUFFIX,vimeocdn.com
+  - DOMAIN-SUFFIX,twitch.tv
+  - DOMAIN-SUFFIX,ttvnw.net
+  - DOMAIN-SUFFIX,jtvnw.net
+  - DOMAIN-SUFFIX,spotify.com
+  - DOMAIN-SUFFIX,scdn.co
+  - DOMAIN-SUFFIX,imgur.com
+  - DOMAIN-SUFFIX,wikipedia.org
+  - DOMAIN-SUFFIX,wikimedia.org
+
+  # Foreign social, messaging, collaboration, cloud, and SaaS
+  - DOMAIN-SUFFIX,x.com
+  - DOMAIN-SUFFIX,twitter.com
+  - DOMAIN-SUFFIX,t.co
+  - DOMAIN-SUFFIX,twimg.com
+  - DOMAIN-SUFFIX,twitteroauth.com
+  - DOMAIN-SUFFIX,pscp.tv
+  - DOMAIN-SUFFIX,periscope.tv
+  - DOMAIN-SUFFIX,vine.co
+  - DOMAIN-SUFFIX,facebook.com
+  - DOMAIN-SUFFIX,fb.com
+  - DOMAIN-SUFFIX,fbcdn.net
+  - DOMAIN-SUFFIX,instagram.com
+  - DOMAIN-SUFFIX,cdninstagram.com
+  - DOMAIN-SUFFIX,threads.net
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,signal.org
+  - DOMAIN-SUFFIX,signal.me
+  - DOMAIN-SUFFIX,slack.com
+  - DOMAIN-SUFFIX,slack-edge.com
+  - DOMAIN-SUFFIX,slack-imgs.com
+  - DOMAIN-SUFFIX,slackb.com
+  - DOMAIN-SUFFIX,slack-files.com
+  - DOMAIN-SUFFIX,zoom.us
+  - DOMAIN-SUFFIX,zoom.com
+  - DOMAIN-SUFFIX,zoomgov.com
+  - DOMAIN-SUFFIX,skype.com
+  - DOMAIN-SUFFIX,skypeassets.com
+  - DOMAIN-SUFFIX,telegram.org
+  - DOMAIN-SUFFIX,telegram.me
+  - DOMAIN-SUFFIX,telegram.dog
+  - DOMAIN-SUFFIX,telegram-cdn.org
+  - DOMAIN-SUFFIX,t.me
+  - DOMAIN-SUFFIX,telegra.ph
+  - DOMAIN-SUFFIX,telesco.pe
+  - DOMAIN-SUFFIX,tdesktop.com
+  - DOMAIN-SUFFIX,reddit.com
+  - DOMAIN-SUFFIX,redd.it
+  - DOMAIN-SUFFIX,redditmedia.com
+  - DOMAIN-SUFFIX,redditstatic.com
+  - DOMAIN-SUFFIX,discord.com
+  - DOMAIN-SUFFIX,discord.gg
+  - DOMAIN-SUFFIX,discordapp.com
+  - DOMAIN-SUFFIX,discordapp.net
+  - DOMAIN-SUFFIX,linkedin.com
+  - DOMAIN-SUFFIX,licdn.com
+  - DOMAIN-SUFFIX,gitlab.com
+  - DOMAIN-SUFFIX,bitbucket.org
+  - DOMAIN-SUFFIX,stackoverflow.com
+  - DOMAIN-SUFFIX,stackexchange.com
   - DOMAIN-SUFFIX,notion.so
   - DOMAIN-SUFFIX,notion.com
   - DOMAIN-SUFFIX,notion.site
@@ -173,110 +220,11 @@ payload:
   - DOMAIN-SUFFIX,medium.com
   - DOMAIN-SUFFIX,substack.com
   - DOMAIN-SUFFIX,quora.com
-  - DOMAIN-SUFFIX,wikipedia.org
-  - DOMAIN-SUFFIX,wikimedia.org
-  - DOMAIN-SUFFIX,spotify.com
-  - DOMAIN-SUFFIX,scdn.co
-  - DOMAIN-SUFFIX,netflix.com
-  - DOMAIN-SUFFIX,nflxvideo.net
-  - DOMAIN-SUFFIX,nflximg.net
-  - DOMAIN-SUFFIX,nflximg.com
-  - DOMAIN-SUFFIX,nflxso.net
-  - DOMAIN-SUFFIX,nflxext.com
-  - DOMAIN-SUFFIX,vimeo.com
-  - DOMAIN-SUFFIX,vimeocdn.com
-  - DOMAIN-SUFFIX,twitch.tv
-  - DOMAIN-SUFFIX,ttvnw.net
-  - DOMAIN-SUFFIX,jtvnw.net
-  - DOMAIN-SUFFIX,imgur.com
-  - DOMAIN-KEYWORD,notion
-  - DOMAIN-KEYWORD,figma
-  - DOMAIN-KEYWORD,canva
-  - DOMAIN-KEYWORD,airtable
-  - DOMAIN-KEYWORD,atlassian
-  - DOMAIN-KEYWORD,dropbox
-  - DOMAIN-KEYWORD,vercel
-  - DOMAIN-KEYWORD,netlify
-  - DOMAIN-KEYWORD,docker
-  - DOMAIN-KEYWORD,openai
-  - DOMAIN-KEYWORD,chatgpt
-  - DOMAIN-KEYWORD,anthropic
-  - DOMAIN-KEYWORD,claude
-  - DOMAIN-KEYWORD,gemini
-  - DOMAIN-KEYWORD,copilot
-  - DOMAIN-KEYWORD,githubcopilot
-  - DOMAIN-KEYWORD,perplexity
-  - DOMAIN-KEYWORD,notebooklm
-  - DOMAIN-SUFFIX,x.com
-  - DOMAIN-SUFFIX,twitter.com
-  - DOMAIN-SUFFIX,t.co
-  - DOMAIN-SUFFIX,twimg.com
-  - DOMAIN-SUFFIX,twitteroauth.com
-  - DOMAIN-SUFFIX,tweetdeck.twitter.com
-  - DOMAIN-SUFFIX,publish.twitter.com
-  - DOMAIN-SUFFIX,syndication.twitter.com
-  - DOMAIN-SUFFIX,pscp.tv
-  - DOMAIN-SUFFIX,periscope.tv
-  - DOMAIN-SUFFIX,vine.co
-  - DOMAIN-SUFFIX,facebook.com
-  - DOMAIN-SUFFIX,fb.com
-  - DOMAIN-SUFFIX,fbcdn.net
-  - DOMAIN-SUFFIX,instagram.com
-  - DOMAIN-SUFFIX,cdninstagram.com
-  - DOMAIN-SUFFIX,threads.net
-  - DOMAIN-SUFFIX,whatsapp.com
-  - DOMAIN-SUFFIX,whatsapp.net
-  - DOMAIN-SUFFIX,signal.org
-  - DOMAIN-SUFFIX,signal.me
-  - DOMAIN-SUFFIX,slack.com
-  - DOMAIN-SUFFIX,slack-edge.com
-  - DOMAIN-SUFFIX,slack-imgs.com
-  - DOMAIN-SUFFIX,slackb.com
-  - DOMAIN-SUFFIX,slack-files.com
-  - DOMAIN-SUFFIX,zoom.us
-  - DOMAIN-SUFFIX,zoom.com
-  - DOMAIN-SUFFIX,zoomgov.com
-  - DOMAIN-SUFFIX,skype.com
-  - DOMAIN-SUFFIX,skypeassets.com
-  - DOMAIN-SUFFIX,teams.microsoft.com
-  - DOMAIN-SUFFIX,teams.live.com
-  - DOMAIN-SUFFIX,telegram.org
-  - DOMAIN-SUFFIX,telegram.me
-  - DOMAIN-SUFFIX,telegram.dog
-  - DOMAIN-SUFFIX,telegram-cdn.org
-  - DOMAIN-SUFFIX,t.me
-  - DOMAIN-SUFFIX,telegra.ph
-  - DOMAIN-SUFFIX,telesco.pe
-  - DOMAIN-SUFFIX,tdesktop.com
-  - DOMAIN-SUFFIX,reddit.com
-  - DOMAIN-SUFFIX,redd.it
-  - DOMAIN-SUFFIX,redditmedia.com
-  - DOMAIN-SUFFIX,redditstatic.com
-  - DOMAIN-SUFFIX,discord.com
-  - DOMAIN-SUFFIX,discord.gg
-  - DOMAIN-SUFFIX,discordapp.com
-  - DOMAIN-SUFFIX,discordapp.net
-  - DOMAIN-SUFFIX,linkedin.com
-  - DOMAIN-SUFFIX,licdn.com
-  - DOMAIN-SUFFIX,github.io
-  - DOMAIN-SUFFIX,githubassets.com
-  - DOMAIN-SUFFIX,githubstatus.com
-  - DOMAIN-SUFFIX,gitlab.com
-  - DOMAIN-SUFFIX,bitbucket.org
-  - DOMAIN-SUFFIX,stackoverflow.com
-  - DOMAIN-SUFFIX,stackexchange.com
-  - DOMAIN-KEYWORD,twitter
-  - DOMAIN-KEYWORD,slack
-  - DOMAIN-KEYWORD,zoom
-  - DOMAIN-KEYWORD,skype
-  - DOMAIN-KEYWORD,telegram
-  - DOMAIN-KEYWORD,discord
-  - DOMAIN-KEYWORD,github
-  - DOMAIN-KEYWORD,gitlab
+
+  # TradingView and overseas financial services
   - DOMAIN-SUFFIX,tradingview.com
   - DOMAIN-SUFFIX,tradingview-widget.com
   - DOMAIN-SUFFIX,tvcdn.net
-  - DOMAIN-KEYWORD,tradingview
   - DOMAIN-SUFFIX,wise.com
   - DOMAIN-SUFFIX,transferwise.com
   - DOMAIN-SUFFIX,wiseassets.com
@@ -298,7 +246,6 @@ payload:
   - DOMAIN-SUFFIX,bnbstatic.com
   - DOMAIN-SUFFIX,binancecnt.com
   - DOMAIN-SUFFIX,biyapay.com
-  - DOMAIN-SUFFIX,hxdsmy.com
   - DOMAIN-SUFFIX,bit.com
   - DOMAIN-SUFFIX,matrixport.com
   - DOMAIN-SUFFIX,matrixport.io
@@ -322,18 +269,3 @@ payload:
   - DOMAIN-SUFFIX,fireblocks.com
   - DOMAIN-SUFFIX,aave.com
   - DOMAIN-SUFFIX,whop.com
-  - DOMAIN-KEYWORD,interactivebrokers
-  - DOMAIN-KEYWORD,ibkr
-  - DOMAIN-KEYWORD,firstrade
-  - DOMAIN-KEYWORD,robinhood
-  - DOMAIN-KEYWORD,sherwood
-  - DOMAIN-KEYWORD,binance
-  - DOMAIN-KEYWORD,biyapay
-  - DOMAIN-KEYWORD,hxdsmy
-  - DOMAIN-KEYWORD,matrixport
-  - DOMAIN-KEYWORD,matrixdock
-  - DOMAIN-KEYWORD,mycactus
-  - DOMAIN-KEYWORD,bitget
-  - DOMAIN-KEYWORD,transferwise
-  - DOMAIN-KEYWORD,plasma
-  - DOMAIN-KEYWORD,ifastgb
